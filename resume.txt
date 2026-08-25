@@ -1,0 +1,41 @@
+Name: Avdesh
+
+Email: jaatavdesh99@gmail.com
+
+Phone: 9461159460
+
+Headline: B.Tech AIML Student
+
+Summary:
+B.Tech student studying Artificial Intelligence and Machine Learning.
+
+Education:
+B.Tech in Artificial Intelligence and Machine Learning
+GLA University
+
+Skills:
+Python
+Java
+HTML
+CSS
+SQL
+
+Experience:
+Fresher
+
+Projects:
+
+Student Management System
+A project for managing student records.
+
+Portfolio Generator
+An AI-assisted project that generates a portfolio from resume information.
+
+Achievements:
+Completed Python Programming Course.
+
+GitHub:
+https://github.com/rahul
+
+LinkedIn:
+https://linkedin.com/in/rahul
